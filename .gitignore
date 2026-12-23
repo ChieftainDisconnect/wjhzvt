@@ -1,0 +1,67 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# C / C++ build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.dylib
+*.a
+*.lib
+nirvana_cpp/test_core.exe
+nirvana_cpp/demo_banking.exe
+build/
+cmake-build-*/
+.cache/
+
+# Packaging / Distribution
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Testing & Coverage (Maintained strictly on local workstation)
+.pytest_cache/
+.coverage
+htmlcov/
+tests/
+test/
+*benchmark*.py
+nirvana_cpp/tests/
+
+# Local Demos, Application Datasets & Domain Experiments
+data/
+scripts/
+banking_econometrics/
+consumer_econometrics/
+static_econometrics/
+
+# Agent blueprints, internal notes, skills & private reports
+skills/
+quant_framework_master_blueprint.md
+AGENTS.md
+NIRVANA_BANKING_SYSTEMIC_RISK_REPORT.md
+*_REPORT.md
+*report*.md
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IDEs & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Prevent uploading test notebooks and datasets
+test_*.ipynb
+*.csv
+all27_*.csv
